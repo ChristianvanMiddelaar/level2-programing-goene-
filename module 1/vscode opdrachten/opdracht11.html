@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Oefening</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f0f0;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin: 5px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Mijn JavaScript Oefening</h1>
+    <button onclick="letTheQuizBegin()"></button>
+    <script>
+        function letTheQuizBegin() {
+            console.log("Script geladen!");
+            let naam = prompt("wat is jouw naam");
+            let kleur = prompt("wat is jouw favoriete kleur");
+            let pizza = confirm("how je van pizza")
+            let getal = prompt("wat is jouw favoriete getal");
+            if (naam == null || naam == "") {
+                alert("vull je naam in");
+            } else if (kleur == null || kleur == "") {
+                alert("vull je favoriete kleur in");
+            } else if (getal == null || getal == "") {
+                alert("vull je favoriete getal in");
+            } else {
+                alert(
+                    "Naam:"+ naam + "\n" +
+                    "Kleur:"+ kleur + "\n" +
+                    "Pizza:"+ pizza + "\n" +
+                    "Getal:"+ getal
+                );
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="berekenLeeftijd()">Bereken</button>
+
+<script>
+function berekenLeeftijd() {
+    let geboortejaar = prompt("In welk jaar ben je geboren?"); // " fergeten
+    let huidigJaar = new Date().getFullYear();
+    let leeftijd = huidigJaar - geboortejaar; //leeftijd met twee d's geschreeven 
+    console.log("Debug: leeftijd =", leeftijd); //console verkeert gespeld
+    alert("Je bent ongeveer " + leeftijd + " jaar oud!");
+}
+</script>
+
+</body>
+</html>

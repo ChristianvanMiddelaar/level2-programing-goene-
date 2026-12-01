@@ -1,0 +1,7 @@
+ECMAScript: een basis voor JavaScript
+
+javascript: pure Javascript zonder extra bibliotheken
+
+vanila Javascript is Javascript zonder extera funksies het heeft de naam "Vanila" want vanila woord gezien als basic dus de basic javascript word vanila genoemd
+
+test
