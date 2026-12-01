@@ -1,0 +1,10 @@
+opdracht 1:
+een expressie is een som terwijl een operator de rekenteekens of gereetschap is
+
+
+een expressie uit het dagelijks leven: ik moet elke dag 20 minuten naar school fietsen en weer trug naar huis dus iets van 
+let fietsTijd = 20 += 20;
+denk ik
+
+
+

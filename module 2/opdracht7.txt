@@ -1,0 +1,5 @@
+1. let
+2. const
+3. let
+4. const
+5. let
